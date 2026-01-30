@@ -1,0 +1,51 @@
+.theme-toggle {
+  /* Inherit base button styles from index.css */
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 0.9em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s;
+  
+  /* Custom styles for theme toggle */
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  background-color: var(--toggle-bg, #1a1a1a);
+  color: var(--toggle-color, inherit);
+  border-color: var(--toggle-border, rgba(255, 255, 255, 0.1));
+  min-width: 100px;
+  justify-content: center;
+}
+
+.theme-toggle:hover {
+  border-color: #646cff;
+  background-color: var(--toggle-bg-hover, #2a2a2a);
+}
+
+.theme-toggle:focus,
+.theme-toggle:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Light theme overrides */
+[data-theme="light"] .theme-toggle {
+  --toggle-bg: #f9f9f9;
+  --toggle-bg-hover: #e9e9e9;
+  --toggle-border: rgba(0, 0, 0, 0.1);
+}
+
+/* Position the toggle button */
+.theme-toggle-container {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1000;
+}
+
+/* Alternative positioning for inline placement */
+.theme-toggle.inline {
+  margin-left: 1rem;
+}
