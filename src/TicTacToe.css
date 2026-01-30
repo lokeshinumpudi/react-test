@@ -1,0 +1,109 @@
+.tic-tac-toe {
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.tic-tac-toe h2 {
+  font-size: 2em;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+  color: #646cff;
+}
+
+.game-status {
+  font-size: 1.2em;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  min-height: 1.5rem;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  width: 240px;
+  height: 240px;
+  margin: 0 auto 2rem;
+  background-color: #646cff;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.square {
+  background-color: #1a1a1a;
+  border: none;
+  border-radius: 4px;
+  font-size: 2em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.25s, transform 0.1s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.87);
+}
+
+.square:hover:not(:disabled) {
+  background-color: #2a2a2a;
+  transform: scale(1.05);
+}
+
+.square:disabled {
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.square:focus,
+.square:focus-visible {
+  outline: 2px solid #646cff;
+  outline-offset: 2px;
+}
+
+.reset-button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #646cff;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.25s;
+}
+
+.reset-button:hover {
+  background-color: #535bf2;
+}
+
+.reset-button:focus,
+.reset-button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  .tic-tac-toe h2 {
+    color: #747bff;
+  }
+
+  .square {
+    background-color: #f9f9f9;
+    color: #213547;
+  }
+
+  .square:hover:not(:disabled) {
+    background-color: #e9e9e9;
+  }
+
+  .board {
+    background-color: #747bff;
+  }
+
+  .reset-button {
+    background-color: #747bff;
+  }
+
+  .reset-button:hover {
+    background-color: #646cff;
+  }
+}
