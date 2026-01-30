@@ -46,12 +46,42 @@ button {
   cursor: pointer;
   transition: border-color 0.25s;
 }
+
+.circular-button {
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9em;
+  font-weight: 600;
+  border: 1px solid transparent;
+  background-color: #1a1a1a;
+  color: rgba(255, 255, 255, 0.87);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
 button:hover {
   border-color: #646cff;
 }
 button:focus,
 button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
+}
+
+.circular-button:hover {
+  border-color: #646cff;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(100, 108, 255, 0.3);
+}
+.circular-button:focus,
+.circular-button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+.circular-button:active {
+  transform: scale(0.95);
 }
 
 @media (prefers-color-scheme: light) {
@@ -64,5 +94,9 @@ button:focus-visible {
   }
   button {
     background-color: #f9f9f9;
+  }
+  .circular-button {
+    background-color: #f9f9f9;
+    color: #213547;
   }
 }
