@@ -1,0 +1,113 @@
+/* Button component styles - extends the global button styles from index.css */
+
+.btn {
+  /* Inherits base button styles from index.css */
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  outline: none;
+}
+
+/* Button variants */
+.btn--primary {
+  background-color: #1a1a1a;
+  color: rgba(255, 255, 255, 0.87);
+}
+
+.btn--primary:hover {
+  border-color: #646cff;
+}
+
+.btn--secondary {
+  background-color: transparent;
+  color: #646cff;
+  border-color: #646cff;
+}
+
+.btn--secondary:hover {
+  background-color: #646cff;
+  color: rgba(255, 255, 255, 0.87);
+}
+
+.btn--outline {
+  background-color: transparent;
+  color: rgba(255, 255, 255, 0.87);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.btn--outline:hover {
+  border-color: #646cff;
+  background-color: rgba(100, 108, 255, 0.1);
+}
+
+/* Button sizes */
+.btn--small {
+  padding: 0.4em 0.8em;
+  font-size: 0.875em;
+}
+
+.btn--medium {
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+}
+
+.btn--large {
+  padding: 0.8em 1.6em;
+  font-size: 1.125em;
+}
+
+/* Button states */
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn:disabled:hover {
+  border-color: transparent;
+  background-color: #1a1a1a;
+}
+
+.btn:focus,
+.btn:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Light mode styles */
+@media (prefers-color-scheme: light) {
+  .btn--primary {
+    background-color: #f9f9f9;
+    color: #213547;
+  }
+  
+  .btn--secondary {
+    color: #747bff;
+    border-color: #747bff;
+  }
+  
+  .btn--secondary:hover {
+    background-color: #747bff;
+    color: #ffffff;
+  }
+  
+  .btn--outline {
+    color: #213547;
+    border-color: rgba(33, 53, 71, 0.3);
+  }
+  
+  .btn--outline:hover {
+    border-color: #747bff;
+    background-color: rgba(116, 123, 255, 0.1);
+  }
+  
+  .btn:disabled:hover {
+    background-color: #f9f9f9;
+  }
+}
