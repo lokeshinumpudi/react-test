@@ -37,6 +37,56 @@
   padding: 2em;
 }
 
+.emoji-section {
+  margin: 2em 0;
+}
+
+.emoji-section h3 {
+  margin-bottom: 1em;
+  font-size: 1.2em;
+  color: #646cff;
+}
+
+.emoji-selector {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5em;
+  margin-bottom: 1em;
+}
+
+.emoji-btn {
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  padding: 0.5em;
+  font-size: 1.5em;
+  cursor: pointer;
+  transition: all 0.25s;
+  min-width: 3em;
+  min-height: 3em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emoji-btn:hover {
+  border-color: #646cff;
+  transform: scale(1.1);
+  background: rgba(100, 108, 255, 0.1);
+}
+
+.emoji-btn:focus,
+.emoji-btn:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+.emoji-btn.selected {
+  border-color: #646cff;
+  background: rgba(100, 108, 255, 0.2);
+  transform: scale(1.05);
+}
+
 .read-the-docs {
   color: #888;
 }
