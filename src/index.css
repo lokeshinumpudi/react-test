@@ -54,6 +54,15 @@ button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 }
 
+button.pink {
+  background-color: #ec4899;
+  color: white;
+}
+button.pink:hover {
+  border-color: #f472b6;
+  background-color: #db2777;
+}
+
 @media (prefers-color-scheme: light) {
   :root {
     color: #213547;
@@ -64,5 +73,12 @@ button:focus-visible {
   }
   button {
     background-color: #f9f9f9;
+  }
+  button.pink {
+    background-color: #ec4899;
+    color: white;
+  }
+  button.pink:hover {
+    background-color: #db2777;
   }
 }
