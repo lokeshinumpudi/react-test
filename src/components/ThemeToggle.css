@@ -1,0 +1,39 @@
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color, transparent);
+  background-color: var(--button-bg, #1a1a1a);
+  color: var(--text-color, inherit);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 120px;
+  justify-content: center;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent-color, #646cff);
+  background-color: var(--button-hover-bg, #2a2a2a);
+}
+
+.theme-toggle:focus,
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--accent-color, #646cff);
+  outline-offset: 2px;
+}
+
+.theme-toggle-icon {
+  font-size: 1.1em;
+  line-height: 1;
+}
+
+.theme-toggle-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Theme-specific styling will be handled by CSS variables in index.css */
